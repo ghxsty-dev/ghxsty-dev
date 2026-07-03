@@ -28,5 +28,5 @@
 ## Contact Me:
 
 ```txt
-Discord: the.ghxsty
+Discord: ghxsty.lol
 Instagram: kivanctsirin
