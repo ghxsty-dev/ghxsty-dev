@@ -1,4 +1,4 @@
-# Fastfetch
+# ghxsty@github:~$ fastfetch
 
 ```text
                  -`                     ghxsty@github
