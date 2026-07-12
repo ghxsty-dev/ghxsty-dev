@@ -1,32 +1,30 @@
-# Hello! I'm Kıvanç!
-## doing somethings
+# ```console
+> fastfetch
 
----
+                 -`                     ghxsty@github
+                .o+`                    -----------------------------
+               `ooo/                    Name      : Kıvanç Toprak
+              `+oooo:                   Alias     : Ghxsty
+             `+oooooo:                  Brand     : SkyBlue
+             -+oooooo+:                 Role      : Developer & Designer
+           `/:-:++oooo+:                Focus     : Discord Systems
+          `/++++/+++++++:               Languages : JavaScript, TypeScript
+         `/++++++++++++++:              Frontend  : HTML, CSS
+        `/+++ooooooooooooo/`            Backend   : Node.js
+       ./ooosssso++osssssso+`           Database  : MongoDB
+      .oossssso-````/ossssss+`          Tools     : Git, VS Code
+     -osssssso.      :ssssssso.         Projects  : Discord Bots
+    :osssssss/        osssso+++.        Website   : ghxsty.lol
+   /ossssssss/        +ssssooo/-        Status    : Building cool things...
+ `/ossssso+/:-        -:/+osssso+-
+`+sso+:-`                 `.-/+oso:
+`++:.                           `-/+/
+.`                                 `
+```
 
-<div align="center">
+## Stats
 
-![Electron](https://img.shields.io/badge/Electron-191970?style=for-the-badge&logo=Electron&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![HTML](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-
-</div>
-
-## Streak
-
-<div align="center">
-
-![GitHub Streak](https://streak-stats.demolab.com?user=ghxsty-dev&theme=tokyonight&hide_border=true)
-
-</div>
-
----
-
-## Contact Me:
-
-```txt
-Discord: ghxsty.lol
-Instagram: kivanctsirin
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=KULLANICI_ADIN&show_icons=true&theme=transparent&hide_border=true"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KULLANICI_ADIN&layout=compact&theme=transparent&hide_border=true"/>
+</p>
