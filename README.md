@@ -6,9 +6,9 @@
                `ooo/                    Name      : Kıvanç Toprak
               `+oooo:                   Alias     : Ghxsty
              `+oooooo:                  Brand     : SkyBlue
-             -+oooooo+:                 Role      : Developer, Designer
-           `/:-:++oooo+:                Focus     : Discord Systems, Logo, Banner
-          `/++++/+++++++:               Stack     : JS • TS • Node.js
+             -+oooooo+:                 Role      : AI Developer
+           `/:-:++oooo+:                Focus     : Discord Systems
+          `/++++/+++++++:               Stack     : JS • TS • Rust
          `/++++++++++++++:              Frontend  : HTML • CSS
         `/+++ooooooooooooo/`            Database  : MongoDB
        ./ooosssso++osssssso+`           Website   : ghxsty.lol
